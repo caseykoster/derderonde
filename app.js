@@ -4,10 +4,9 @@
 
   const MANIFEST_URL = 'data/chapters.json';
   const RANDOM_COUNT = 25;
-  // A missed card comes back after this many other cards (plus a little randomness),
-  // so it isn't shown again immediately unless it's the only one left.
-  const REQUEUE_GAP_MIN = 3;
-  const REQUEUE_GAP_JITTER = 3;
+  // A missed card is shuffled back in at a random spot among the remaining cards,
+  // but at least this many cards later (fewer only when not enough cards are left).
+  const REQUEUE_MIN_GAP = 3;
 
   // Chapter files may come from different chats, so accept many key names.
   const FRONT_KEYS = ['front', 'dutch', 'nl', 'nederlands', 'term', 'word', 'woord', 'question', 'prompt'];
@@ -226,8 +225,10 @@
       session.mastered++;
     } else {
       session.misses.set(item.card.id, (session.misses.get(item.card.id) || 0) + 1);
-      const gap = REQUEUE_GAP_MIN + Math.floor(Math.random() * REQUEUE_GAP_JITTER);
-      session.queue.splice(Math.min(gap, session.queue.length), 0, item);
+      const len = session.queue.length;
+      const earliest = Math.min(REQUEUE_MIN_GAP, len);
+      const pos = earliest + Math.floor(Math.random() * (len - earliest + 1));
+      session.queue.splice(pos, 0, item);
     }
     nextCard();
   }
