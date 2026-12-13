@@ -5,7 +5,7 @@ A static flashcard site with no build step and no dependencies.
 ## How a session works
 - Pick one or more chapters, or **Random 25** to draw 25 cards from all chapters.
 - Tap the card to see the answer, then mark **Got it** or **Missed it**.
-- A missed card goes back into the deck a few cards later. It keeps coming back until you get it right.
+- A missed card is shuffled back into the remaining cards (never sooner than 3 cards later). It keeps coming back until you get it right.
 - At the end you see the cards you missed most, with a button to study only those again.
 - Cards always show the Dutch side first.
 - Keyboard: `Space` flips the card, `←` or `1` marks it missed, `→` or `2` marks it right.
