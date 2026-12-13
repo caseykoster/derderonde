@@ -1,0 +1,274 @@
+[
+  {
+    "id": "les6-niet-zozeer",
+    "chapters": [
+      6
+    ],
+    "type": "phrase",
+    "dutch": "niet zozeer",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "not so much (as)",
+    "irregular_forms": null,
+    "notes": "often in the pattern: niet zozeer X als Y = not so much X as Y",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-verwijzen",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "verwijzen naar",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "naar",
+    "english": "to refer to, to point to",
+    "irregular_forms": "verwees, heeft verwezen",
+    "notes": "seen as: verwezen. Also: iemand doorverwijzen = to refer someone (e.g. to a doctor)",
+    "check_meaning": true
+  },
+  {
+    "id": "les6-vervolgens",
+    "chapters": [
+      6
+    ],
+    "type": "adverb",
+    "dutch": "vervolgens",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "then, next, subsequently",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les6-vereenvoudigen",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "vereenvoudigen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to simplify",
+    "irregular_forms": null,
+    "notes": "seen as: vereenvoudigden. Regular: vereenvoudigde(n), vereenvoudigd",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-dadelijk",
+    "chapters": [
+      6
+    ],
+    "type": "adverb",
+    "dutch": "dadelijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "in a moment, shortly",
+    "irregular_forms": null,
+    "notes": "in the Netherlands usually 'in a little while' (also: tot dadelijk = see you in a bit). Close to: zo meteen, straks",
+    "check_meaning": true
+  },
+  {
+    "id": "les6-eigenschap",
+    "chapters": [
+      6
+    ],
+    "type": "noun",
+    "dutch": "eigenschap",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "characteristic, property, trait",
+    "irregular_forms": null,
+    "notes": "plural: eigenschappen",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-stevig",
+    "chapters": [
+      6
+    ],
+    "type": "adjective",
+    "dutch": "stevig",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "sturdy, firm, solid; also substantial (a stevige maaltijd)",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les6-prijzen",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "prijzen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to praise",
+    "irregular_forms": "prees, heeft geprezen",
+    "notes": "seen as: geprezen. Not to be confused with the noun: de prijzen (prices)",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-bedenkingen-hebben-bij",
+    "chapters": [
+      6
+    ],
+    "type": "phrase",
+    "dutch": "bedenkingen hebben bij",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "bij",
+    "english": "to have reservations about, to have doubts about",
+    "irregular_forms": null,
+    "notes": "seen as: hun bedenkingen hebben bij. Noun: de bedenking, pl. bedenkingen",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-aantreffen",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "aantreffen",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to find, to come across",
+    "irregular_forms": "trof aan, heeft aangetroffen",
+    "notes": "seen as: aantreft",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-ontbreken",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "ontbreken",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to be missing, to be lacking",
+    "irregular_forms": "ontbrak, heeft ontbroken",
+    "notes": "seen as: ontbrak. Often: het ontbreekt (iemand) aan ... = there is a lack of ...",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-hechten-aan",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "hechten aan",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "aan",
+    "english": "to attach (importance or value) to",
+    "irregular_forms": null,
+    "notes": "regular: hechtte, gehecht. Typical: belang / waarde hechten aan",
+    "check_meaning": true
+  },
+  {
+    "id": "les6-nuchterheid",
+    "chapters": [
+      6
+    ],
+    "type": "noun",
+    "dutch": "nuchterheid",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "soberness, level-headedness, down-to-earth attitude",
+    "irregular_forms": null,
+    "notes": "from the adjective nuchter",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-beheersing",
+    "chapters": [
+      6
+    ],
+    "type": "noun",
+    "dutch": "beheersing",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "control, command (of a language, of emotions)",
+    "irregular_forms": null,
+    "notes": "from beheersen (beheerste, beheerst)",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-vervagen",
+    "chapters": [
+      6
+    ],
+    "type": "verb",
+    "dutch": "vervagen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to fade, to blur",
+    "irregular_forms": null,
+    "notes": "seen as: vervaagd. vervaagde, is vervaagd (with zijn)",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-onderwijzer",
+    "chapters": [
+      6
+    ],
+    "type": "noun",
+    "dutch": "onderwijzer",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "teacher (primary school; somewhat old-fashioned), instructor",
+    "irregular_forms": null,
+    "notes": "seen as: onderwijzers. Feminine: de onderwijzeres",
+    "check_meaning": false
+  },
+  {
+    "id": "les6-gebrekkig",
+    "chapters": [
+      6
+    ],
+    "type": "adjective",
+    "dutch": "gebrekkig",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "deficient, poor, faulty",
+    "irregular_forms": null,
+    "notes": "from het gebrek (lack). Typical: gebrekkig Nederlands",
+    "check_meaning": false
+  }
+]
