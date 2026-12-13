@@ -9,6 +9,11 @@
       "id": "les7",
       "title": "Les 7",
       "file": "les7.json"
+    },
+    {
+      "id": "les9",
+      "title": "Les 9",
+      "file": "les9.json"
     }
   ]
 }

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "les9-uitdaging",
+    "chapters": [
+      9
+    ],
+    "type": "noun",
+    "dutch": "uitdaging",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "challenge",
+    "irregular_forms": null,
+    "notes": "seen as: uitdagingen (plural, regular). Related verb: uitdagen (separable)",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-ombuigen",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "ombuigen",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to bend, to redirect, to turn around (a trend, a policy)",
+    "irregular_forms": "boog om, heeft omgebogen",
+    "notes": "seen as: omgebogen",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-bedreiging",
+    "chapters": [
+      9
+    ],
+    "type": "noun",
+    "dutch": "bedreiging",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "threat",
+    "irregular_forms": null,
+    "notes": "from bedreigen (to threaten)",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-betreffen",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "betreffen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to concern, to relate to",
+    "irregular_forms": "betrof, heeft betroffen",
+    "notes": "seen as: betreft. Typical: wat ... betreft = as far as ... is concerned",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-aantrekkelijk",
+    "chapters": [
+      9
+    ],
+    "type": "adjective",
+    "dutch": "aantrekkelijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "attractive, appealing",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les9-voltooien",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "voltooien",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to complete, to finish",
+    "irregular_forms": null,
+    "notes": "seen as: voltooid. Regular: voltooide, voltooid",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-gevecht",
+    "chapters": [
+      9
+    ],
+    "type": "noun",
+    "dutch": "gevecht",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "fight, battle",
+    "irregular_forms": null,
+    "notes": "plural: gevechten",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-naarmate",
+    "chapters": [
+      9
+    ],
+    "type": "conjunction",
+    "dutch": "naarmate",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "as, to the extent that (as something increases or decreases)",
+    "irregular_forms": null,
+    "notes": "starts a subordinate clause, verb at the end: naarmate het groter wordt, ...",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-besef",
+    "chapters": [
+      9
+    ],
+    "type": "noun",
+    "dutch": "besef",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "awareness, realisation, sense (of)",
+    "irregular_forms": null,
+    "notes": "no plural in general use. Related verb: beseffen (to realise)",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-doordringen",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "doordringen (tot)",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": "tot",
+    "english": "to sink in, to get through, to penetrate",
+    "irregular_forms": "drong door, is doorgedrongen",
+    "notes": "seen as: besef ... doordrong. Typical: het besef dringt tot iemand door = it sinks in. Note: the inseparable verb doordringen (doordrongen van) means 'to be imbued with'",
+    "check_meaning": true
+  },
+  {
+    "id": "les9-noodgedwongen",
+    "chapters": [
+      9
+    ],
+    "type": "adverb",
+    "dutch": "noodgedwongen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "out of necessity, forced by circumstances",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les9-stroomafwaarts",
+    "chapters": [
+      9
+    ],
+    "type": "adverb",
+    "dutch": "stroomafwaarts",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "downstream",
+    "irregular_forms": null,
+    "notes": "opposite: stroomopwaarts",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-overtollig",
+    "chapters": [
+      9
+    ],
+    "type": "adjective",
+    "dutch": "overtollig",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "superfluous, surplus, excess",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les9-uitrusten",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "uitrusten",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to rest, to take a break (also: to equip, uitrusten met)",
+    "irregular_forms": null,
+    "notes": "rustte uit, heeft uitgerust (regular)",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-voorhanden",
+    "chapters": [
+      9
+    ],
+    "type": "adjective",
+    "dutch": "voorhanden",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "available, at hand",
+    "irregular_forms": null,
+    "notes": "usually: voorhanden zijn (formal)",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-dichtstorten",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "dichtstorten",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to fill in by dumping material, to cover over",
+    "irregular_forms": null,
+    "notes": "seen as: dichtgestorte (adjective). Regular: stortte dicht, heeft dichtgestort",
+    "check_meaning": true
+  },
+  {
+    "id": "les9-deskundige",
+    "chapters": [
+      9
+    ],
+    "type": "noun",
+    "dutch": "deskundige",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "expert",
+    "irregular_forms": null,
+    "notes": "seen as: deskundigen (plural). Adjective: deskundig (expert, skilled)",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-wijzigen",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "wijzigen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to change, to amend (more formal than veranderen)",
+    "irregular_forms": null,
+    "notes": "seen as: gewijzigd. Regular: wijzigde, heeft gewijzigd",
+    "check_meaning": false
+  },
+  {
+    "id": "les9-stuiten",
+    "chapters": [
+      9
+    ],
+    "type": "verb",
+    "dutch": "stuiten op",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "op",
+    "english": "to run into, to come up against, to encounter (problems, resistance)",
+    "irregular_forms": null,
+    "notes": "regular: stuitte, is gestuit (with zijn)",
+    "check_meaning": false
+  }
+]
