@@ -18,7 +18,6 @@
   const $ = (id) => document.getElementById(id);
 
   let chapters = [];      // [{ id, title, cards: [{ id, front, back, notes, chapterTitle }] }]
-  let labels = { front: 'Dutch', back: 'English' };
   let lastDeck = [];      // the deck used for the most recent session, for "Same set again"
   let session = null;
 
@@ -82,8 +81,6 @@
 
   async function loadAll() {
     const manifest = await fetchJSON(MANIFEST_URL);
-    if (manifest.frontLabel) labels.front = manifest.frontLabel;
-    if (manifest.backLabel) labels.back = manifest.backLabel;
     const entries = Array.isArray(manifest) ? manifest : manifest.chapters || [];
 
     const problems = [];
@@ -118,15 +115,6 @@
   // ---------- Home ----------
 
   function renderHome() {
-    $('dir-front-label').textContent = `${labels.front} → ${labels.back}`;
-    $('dir-back-label').textContent = `${labels.back} → ${labels.front}`;
-
-    const saved = localStorage.getItem('direction');
-    if (saved) {
-      const r = document.querySelector(`input[name="direction"][value="${saved}"]`);
-      if (r) r.checked = true;
-    }
-
     const list = $('chapter-list');
     list.replaceChildren();
     if (!chapters.length) {
@@ -169,10 +157,6 @@
     $('toggle-all').textContent = boxes.length && sel.length === boxes.length ? 'Select none' : 'Select all';
   }
 
-  function currentDirection() {
-    return document.querySelector('input[name="direction"]:checked')?.value || 'front';
-  }
-
   // ---------- Session ----------
 
   function shuffle(arr) {
@@ -187,13 +171,8 @@
   function startSession(deck) {
     if (!deck.length) return;
     lastDeck = deck;
-    const direction = currentDirection();
     session = {
-      queue: shuffle(deck).map((card) => ({
-        card,
-        // In mixed mode each card gets a fixed random side for the whole session.
-        showBack: direction === 'back' || (direction === 'mixed' && Math.random() < 0.5),
-      })),
+      queue: shuffle(deck).map((card) => ({ card })),
       total: deck.length,
       mastered: 0,
       misses: new Map(),
@@ -212,10 +191,10 @@
   }
 
   function renderCard() {
-    const { card, showBack } = session.current;
+    const { card } = session.current;
     $('card-chapter').textContent = [card.chapterTitle, card.type].filter(Boolean).join(' · ');
-    $('card-front').textContent = showBack ? card.back : card.front;
-    $('card-back').textContent = showBack ? card.front : card.back;
+    $('card-front').textContent = card.front;
+    $('card-back').textContent = card.back;
     $('card-forms').textContent = card.forms;
     $('card-notes').textContent = card.notes;
 
@@ -294,9 +273,6 @@
   }
 
   function bind() {
-    document.querySelectorAll('input[name="direction"]').forEach((r) =>
-      r.addEventListener('change', () => localStorage.setItem('direction', currentDirection())));
-
     $('toggle-all').addEventListener('click', () => {
       const boxes = [...document.querySelectorAll('#chapter-list input')];
       const allOn = boxes.every((b) => b.checked);

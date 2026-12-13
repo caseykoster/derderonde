@@ -7,7 +7,7 @@ A static flashcard site with no build step and no dependencies.
 - Tap the card to see the answer, then mark **Got it** or **Missed it**.
 - A missed card goes back into the deck a few cards later. It keeps coming back until you get it right.
 - At the end you see the cards you missed most, with a button to study only those again.
-- You can study Dutch → English, English → Dutch, or mixed.
+- Cards always show the Dutch side first.
 - Keyboard: `Space` flips the card, `←` or `1` marks it missed, `→` or `2` marks it right.
 
 ## Adding a chapter

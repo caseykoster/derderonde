@@ -86,18 +86,6 @@ html, body {
   color: var(--accent); font: inherit; font-weight: 600; cursor: pointer;
 }
 
-/* Direction toggle */
-.segmented { display: flex; flex-wrap: wrap; gap: 6px; }
-.segmented label { flex: 1 1 auto; }
-.segmented input { position: absolute; opacity: 0; pointer-events: none; }
-.segmented span {
-  display: block; text-align: center; padding: 10px 8px;
-  border: 1px solid var(--line); border-radius: 10px;
-  font-size: .9rem; cursor: pointer; white-space: nowrap;
-}
-.segmented input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
-.segmented input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
-
 /* Chapter list */
 .chapter-list { list-style: none; margin: 0 0 14px; padding: 0; }
 .chapter-list li label {
