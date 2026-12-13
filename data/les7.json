@@ -1,0 +1,370 @@
+[
+  {
+    "id": "les7-voet-aan-wal",
+    "chapters": [
+      7
+    ],
+    "type": "phrase",
+    "dutch": "voet aan wal (krijgen / zetten)",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to gain a foothold, to set foot on land and establish oneself",
+    "irregular_forms": null,
+    "notes": "usually with krijgen or zetten",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-autochtoon",
+    "chapters": [
+      7
+    ],
+    "type": "adjective",
+    "dutch": "autochtoon",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "native, indigenous (belonging to the original population)",
+    "irregular_forms": null,
+    "notes": "seen as: autochtone. Also a noun: de autochtoon, pl. autochtonen. Opposite: allochtoon",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-ten-opzichte-van",
+    "chapters": [
+      7
+    ],
+    "type": "phrase",
+    "dutch": "ten opzichte van",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "in relation to, compared to",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les7-beweren",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "beweren",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to claim, to assert",
+    "irregular_forms": null,
+    "notes": "seen as: beweerde. Past tense beweerde, participle beweerd (regular)",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-pronkzucht",
+    "chapters": [
+      7
+    ],
+    "type": "noun",
+    "dutch": "pronkzucht",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "love of showing off, ostentation",
+    "irregular_forms": null,
+    "notes": "no plural in general use",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-afwijkend",
+    "chapters": [
+      7
+    ],
+    "type": "adjective",
+    "dutch": "afwijkend",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "deviating, different from the norm",
+    "irregular_forms": null,
+    "notes": "seen as: afwijkende. From afwijken van (separable: week af, is afgeweken)",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-het-gevaar-lopen",
+    "chapters": [
+      7
+    ],
+    "type": "phrase",
+    "dutch": "het gevaar lopen (dat / om te)",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to run the risk (of)",
+    "irregular_forms": null,
+    "notes": "seen as: liepen het gevaar. lopen: liep, heeft gelopen",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-relativeren",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "relativeren",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to put into perspective, to play down",
+    "irregular_forms": null,
+    "notes": "seen as: gerelativeerd. Regular: relativeerde, gerelativeerd",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-zich-richten",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "zich richten op / tot",
+    "article": null,
+    "reflexive": true,
+    "separable": false,
+    "preposition": "op / tot",
+    "english": "to focus on, to be aimed at (op); to address, to turn to (tot)",
+    "irregular_forms": null,
+    "notes": "seen as: richt zich. Regular: richtte, gericht",
+    "check_meaning": true
+  },
+  {
+    "id": "les7-bedevaart",
+    "chapters": [
+      7
+    ],
+    "type": "noun",
+    "dutch": "bedevaart",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "pilgrimage",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les7-koersen",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "koersen op / naar",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "op / naar",
+    "english": "to head for, to steer a course towards",
+    "irregular_forms": null,
+    "notes": "seen as: koerste. Regular: koerste, gekoerst. Related: de koers (course)",
+    "check_meaning": true
+  },
+  {
+    "id": "les7-aan-de-wieg-staan-van",
+    "chapters": [
+      7
+    ],
+    "type": "phrase",
+    "dutch": "aan de wieg staan van",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to be at the origin of, to be at the cradle of",
+    "irregular_forms": null,
+    "notes": "seen as: aan de wieg van",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-tegelijkertijd",
+    "chapters": [
+      7
+    ],
+    "type": "adverb",
+    "dutch": "tegelijkertijd",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "at the same time",
+    "irregular_forms": null,
+    "notes": "short form: tegelijk",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-aantasten",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "aantasten",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to damage, to affect, to attack (health, reputation, values)",
+    "irregular_forms": null,
+    "notes": "seen as: aangetast. Separable: tastte aan, heeft aangetast",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-strijden",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "strijden voor / tegen / om",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "voor / tegen / om",
+    "english": "to fight, to struggle",
+    "irregular_forms": "streed, heeft gestreden",
+    "notes": "seen as: gestreden",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-pleiten",
+    "chapters": [
+      7
+    ],
+    "type": "verb",
+    "dutch": "pleiten voor / tegen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "voor / tegen",
+    "english": "to argue in favour of / against, to plead",
+    "irregular_forms": null,
+    "notes": "seen as: gepleit. Regular: pleitte, gepleit",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-het-gerucht-gaat",
+    "chapters": [
+      7
+    ],
+    "type": "phrase",
+    "dutch": "het gerucht gaat (dat)",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "rumour has it (that)",
+    "irregular_forms": null,
+    "notes": "seen as: ging het gerucht. Noun: het gerucht, pl. geruchten",
+    "check_meaning": true
+  },
+  {
+    "id": "les7-opvatting",
+    "chapters": [
+      7
+    ],
+    "type": "noun",
+    "dutch": "opvatting",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "view, opinion",
+    "irregular_forms": null,
+    "notes": "seen as: opvattingen (plural, regular)",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-gezag",
+    "chapters": [
+      7
+    ],
+    "type": "noun",
+    "dutch": "gezag",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "authority",
+    "irregular_forms": null,
+    "notes": "no plural in general use",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-invloedrijk",
+    "chapters": [
+      7
+    ],
+    "type": "adjective",
+    "dutch": "invloedrijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "influential",
+    "irregular_forms": null,
+    "notes": "seen as: invloedrijke. From de invloed (influence)",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-betoog",
+    "chapters": [
+      7
+    ],
+    "type": "noun",
+    "dutch": "betoog",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "argument, reasoned case, persuasive text",
+    "irregular_forms": null,
+    "notes": "plural: betogen. Related verb: betogen (to argue, to demonstrate)",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-onterecht",
+    "chapters": [
+      7
+    ],
+    "type": "adjective",
+    "dutch": "onterecht",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "unjustified, wrongly",
+    "irregular_forms": null,
+    "notes": "opposite: terecht",
+    "check_meaning": false
+  },
+  {
+    "id": "les7-uitgesproken",
+    "chapters": [
+      7
+    ],
+    "type": "adjective",
+    "dutch": "uitgesproken",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "pronounced, marked, outspoken (a clear, strong opinion)",
+    "irregular_forms": null,
+    "notes": "participle of uitspreken (separable: sprak uit, heeft uitgesproken); also 'to express, to pronounce'",
+    "check_meaning": true
+  }
+]

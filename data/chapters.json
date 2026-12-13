@@ -1,0 +1,7 @@
+{
+  "frontLabel": "Dutch",
+  "backLabel": "English",
+  "chapters": [
+    { "id": "les7", "title": "Les 7", "file": "les7.json" }
+  ]
+}

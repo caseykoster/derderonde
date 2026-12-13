@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Derde Ronde · Flashcards</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+
+    <!-- HOME -->
+    <section id="home" class="screen">
+      <header class="masthead">
+        <h1>Derde Ronde</h1>
+        <p class="sub">Flashcards</p>
+      </header>
+
+      <div id="load-error" class="notice error" hidden></div>
+
+      <div class="panel">
+        <h2>Direction</h2>
+        <div class="segmented" role="radiogroup" aria-label="Card direction">
+          <label><input type="radio" name="direction" value="front" checked /><span id="dir-front-label">Dutch → English</span></label>
+          <label><input type="radio" name="direction" value="back" /><span id="dir-back-label">English → Dutch</span></label>
+          <label><input type="radio" name="direction" value="mixed" /><span>Mixed</span></label>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Random review</h2>
+        <p class="hint">25 cards drawn from every chapter.</p>
+        <button id="start-random" class="btn primary wide" disabled>Random 25</button>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Chapters</h2>
+          <button id="toggle-all" class="link-btn" type="button">Select all</button>
+        </div>
+        <ul id="chapter-list" class="chapter-list">
+          <li class="hint">Loading…</li>
+        </ul>
+        <button id="start-chapters" class="btn primary wide" disabled>Study selected</button>
+      </div>
+    </section>
+
+    <!-- STUDY -->
+    <section id="study" class="screen" hidden>
+      <div class="study-top">
+        <button id="quit" class="link-btn" type="button">← Quit</button>
+        <span id="progress-text" class="progress-text"></span>
+      </div>
+      <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+
+      <button id="card" class="card" type="button" aria-live="polite">
+        <span id="card-chapter" class="card-chapter"></span>
+        <span id="card-front" class="card-front"></span>
+        <span id="card-divider" class="card-divider" hidden></span>
+        <span id="card-back" class="card-back" hidden></span>
+        <span id="card-forms" class="card-forms" hidden></span>
+        <span id="card-notes" class="card-notes" hidden></span>
+        <span id="card-flag" class="card-flag" hidden>⚑ Double-check this meaning in the book</span>
+        <span id="card-tap" class="card-tap">Tap to reveal</span>
+      </button>
+
+      <div id="grade" class="grade" hidden>
+        <button id="wrong" class="btn wrong" type="button">✗ Missed it</button>
+        <button id="right" class="btn right" type="button">✓ Got it</button>
+      </div>
+      <p class="keys hint">Space: flip · ← or 1: missed · → or 2: got it</p>
+    </section>
+
+    <!-- DONE -->
+    <section id="done" class="screen" hidden>
+      <header class="masthead">
+        <h1>Klaar!</h1>
+        <p id="done-summary" class="sub"></p>
+      </header>
+      <div id="missed-panel" class="panel" hidden>
+        <h2>Trickiest cards</h2>
+        <ul id="missed-list" class="missed-list"></ul>
+        <button id="retry-missed" class="btn primary wide" type="button">Study these again</button>
+      </div>
+      <button id="restart" class="btn primary wide" type="button">Same set again</button>
+      <button id="home-btn" class="btn wide" type="button">Back to chapters</button>
+    </section>
+
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
