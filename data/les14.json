@@ -1,0 +1,290 @@
+[
+  {
+    "id": "les14-ga-er-maar-aan-staan",
+    "chapters": [
+      14
+    ],
+    "type": "phrase",
+    "dutch": "ga er maar aan staan",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "go ahead and try it yourself; you try it then (informal, a bit sarcastic: it's harder than it looks)",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les14-eigenwijs",
+    "chapters": [
+      14
+    ],
+    "type": "adjective",
+    "dutch": "eigenwijs",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "headstrong, stubborn, doing things one's own way",
+    "irregular_forms": null,
+    "notes": "eigen (own) + wijs (wise). Mildly negative in everyday use; neutral to positive for design",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-uiterlijk",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "uiterlijk",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "outward appearance, looks",
+    "irregular_forms": null,
+    "notes": "typical: modern van uiterlijk. Opposite: het innerlijk. Also an adverb: uiterlijk vrijdag = by Friday at the latest",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-menselijk",
+    "chapters": [
+      14
+    ],
+    "type": "adjective",
+    "dutch": "menselijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "human, of people",
+    "irregular_forms": null,
+    "notes": "seen as: menselijke. From de mens (person). Related: de mensheid, onmenselijk",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-oppervlak",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "oppervlak",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "surface, area",
+    "irregular_forms": null,
+    "notes": "plural: oppervlakken. Related: de oppervlakte (area in m2), oppervlakkig (superficial)",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-vernieuwend",
+    "chapters": [
+      14
+    ],
+    "type": "adjective",
+    "dutch": "vernieuwend",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "innovative, renewing",
+    "irregular_forms": null,
+    "notes": "present participle of vernieuwen (inseparable: vernieuwde, heeft vernieuwd)",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-antraciet",
+    "chapters": [
+      14
+    ],
+    "type": "adjective",
+    "dutch": "antraciet",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "anthracite (very dark grey, almost black)",
+    "irregular_forms": null,
+    "notes": "usually no ending. Pronounced an-tra-SIET",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-winkelketen",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "winkelketen",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "retail chain, chain of shops",
+    "irregular_forms": null,
+    "notes": "plural: winkelketens",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-overigens",
+    "chapters": [
+      14
+    ],
+    "type": "adverb",
+    "dutch": "overigens",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "by the way, incidentally",
+    "irregular_forms": null,
+    "notes": "more formal than trouwens",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-nuchter",
+    "chapters": [
+      14
+    ],
+    "type": "adjective",
+    "dutch": "nuchter",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "sober, level-headed, down-to-earth",
+    "irregular_forms": null,
+    "notes": "also: not drunk, or on an empty stomach. Related: nuchterheid",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-landschapsinrichting",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "landschapsinrichting",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "landscape planning, the way land is laid out",
+    "irregular_forms": null,
+    "notes": "landschap + s + inrichting. Related verb: inrichten (separable: richtte in, heeft ingericht)",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-indelen",
+    "chapters": [
+      14
+    ],
+    "type": "verb",
+    "dutch": "indelen in",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": "in",
+    "english": "to divide, to arrange, to classify",
+    "irregular_forms": null,
+    "notes": "seen as: ingedeeld. Separable: deelde in, heeft ingedeeld. Noun: de indeling",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-vlakverdeling",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "vlakverdeling",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "division of a surface into planes or areas",
+    "irregular_forms": null,
+    "notes": "vlak + verdeling. Used for landscapes and for paintings",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-een-keur-aan",
+    "chapters": [
+      14
+    ],
+    "type": "phrase",
+    "dutch": "een keur aan",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "aan",
+    "english": "a wide selection of, a whole range of",
+    "irregular_forms": null,
+    "notes": "followed by a plural noun without article: een keur aan antwoorden",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-uitweiden",
+    "chapters": [
+      14
+    ],
+    "type": "verb",
+    "dutch": "uitweiden over",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": "over",
+    "english": "to elaborate at length on, to hold forth about",
+    "irregular_forms": null,
+    "notes": "seen as: uit te weiden. Separable: weidde uit, heeft uitgeweid",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-flauwekul",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "flauwekul",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "nonsense, rubbish (informal)",
+    "irregular_forms": null,
+    "notes": "no plural",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-stroming",
+    "chapters": [
+      14
+    ],
+    "type": "noun",
+    "dutch": "stroming",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "movement or school (art, ideas); also a current (water, air)",
+    "irregular_forms": null,
+    "notes": "plural: stromingen. From stromen (to flow)",
+    "check_meaning": false
+  },
+  {
+    "id": "les14-kantelen",
+    "chapters": [
+      14
+    ],
+    "type": "verb",
+    "dutch": "kantelen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to tilt, to tip over, to turn on an edge",
+    "irregular_forms": null,
+    "notes": "seen as: gekanteld. Regular: kantelde; heeft gekanteld (transitive), is gekanteld (intransitive)",
+    "check_meaning": false
+  }
+]
