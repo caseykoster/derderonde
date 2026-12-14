@@ -1,0 +1,258 @@
+[
+  {
+    "id": "les4-indruk",
+    "chapters": [
+      4
+    ],
+    "type": "noun",
+    "dutch": "indruk",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "impression",
+    "irregular_forms": null,
+    "notes": "plural: indrukken. Typical: indruk maken op = to impress; de indruk hebben dat ... = to have the impression that ...",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-kreet",
+    "chapters": [
+      4
+    ],
+    "type": "noun",
+    "dutch": "kreet",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "cry, shout, exclamation; also catchphrase, slogan",
+    "irregular_forms": null,
+    "notes": "plural: kreten (the spelling changes: ee becomes e)",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-tijdperk",
+    "chapters": [
+      4
+    ],
+    "type": "noun",
+    "dutch": "tijdperk",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "era, age, period",
+    "irregular_forms": null,
+    "notes": "plural: tijdperken",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-tegelijk",
+    "chapters": [
+      4
+    ],
+    "type": "adverb",
+    "dutch": "tegelijk (met)",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "at the same time (as)",
+    "irregular_forms": null,
+    "notes": "short form of tegelijkertijd, which is on the Les 7 list",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-kraken",
+    "chapters": [
+      4
+    ],
+    "type": "verb",
+    "dutch": "kraken",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to crack, to hack (an account); also: to squat (a building), to creak",
+    "irregular_forms": null,
+    "notes": "seen as: gekraakt. Regular: kraakte, heeft gekraakt",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-vindingrijk",
+    "chapters": [
+      4
+    ],
+    "type": "adjective",
+    "dutch": "vindingrijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "inventive, resourceful",
+    "irregular_forms": null,
+    "notes": "seen as: vindingrijke. From de vinding (invention)",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-vastleggen",
+    "chapters": [
+      4
+    ],
+    "type": "verb",
+    "dutch": "vastleggen",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to record, to capture, to lay down (in writing)",
+    "irregular_forms": null,
+    "notes": "seen as: vastgelegd. Separable: legde vast, heeft vastgelegd",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-dalen",
+    "chapters": [
+      4
+    ],
+    "type": "verb",
+    "dutch": "dalen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to fall, to decrease, to go down",
+    "irregular_forms": null,
+    "notes": "seen as: gedaald. Regular: daalde, is gedaald (with zijn)",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-om-maar-te-zwijgen-van",
+    "chapters": [
+      4
+    ],
+    "type": "phrase",
+    "dutch": "om maar te zwijgen van",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "not to mention, let alone",
+    "irregular_forms": null,
+    "notes": "zwijgen is irregular: zweeg, heeft gezwegen",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-boeien",
+    "chapters": [
+      4
+    ],
+    "type": "verb",
+    "dutch": "boeien",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to fascinate, to hold someone's interest; informal: het boeit me niet = I don't care",
+    "irregular_forms": null,
+    "notes": "regular: boeide, heeft geboeid. Also: to handcuff (the same verb). Adjective: boeiend (fascinating)",
+    "check_meaning": true
+  },
+  {
+    "id": "les4-kennelijk",
+    "chapters": [
+      4
+    ],
+    "type": "adverb",
+    "dutch": "kennelijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "apparently, evidently",
+    "irregular_forms": null,
+    "notes": "close to blijkbaar",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-hinderlijk",
+    "chapters": [
+      4
+    ],
+    "type": "adjective",
+    "dutch": "hinderlijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "annoying, bothersome, obstructive",
+    "irregular_forms": null,
+    "notes": "seen as: hinderlijke. From de hinder / hinderen (to bother)",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-gemak",
+    "chapters": [
+      4
+    ],
+    "type": "noun",
+    "dutch": "gemak",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "ease, convenience, comfort",
+    "irregular_forms": null,
+    "notes": "plural: gemakken. Typical: voor het gemak (for convenience), op zijn gemak (at ease)",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-grootschalig",
+    "chapters": [
+      4
+    ],
+    "type": "adjective",
+    "dutch": "grootschalig",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "large-scale",
+    "irregular_forms": null,
+    "notes": "seen as: grootschalige",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-klus",
+    "chapters": [
+      4
+    ],
+    "type": "noun",
+    "dutch": "klus",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "job, task (often an odd job or DIY job)",
+    "irregular_forms": null,
+    "notes": "plural: klussen",
+    "check_meaning": false
+  },
+  {
+    "id": "les4-rondspoken",
+    "chapters": [
+      4
+    ],
+    "type": "verb",
+    "dutch": "rondspoken",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to roam about like a ghost, to haunt; also of thoughts or ideas in someone's head",
+    "irregular_forms": null,
+    "notes": "regular: spookte rond, heeft rondgespookt",
+    "check_meaning": true
+  }
+]
