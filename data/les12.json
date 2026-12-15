@@ -1,0 +1,354 @@
+[
+  {
+    "id": "les12-na-rijp-beraad",
+    "chapters": [
+      12
+    ],
+    "type": "phrase",
+    "dutch": "na rijp beraad",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "after careful consideration",
+    "irregular_forms": null,
+    "notes": "rijp = ripe; het beraad = deliberation",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-uitermate",
+    "chapters": [
+      12
+    ],
+    "type": "adverb",
+    "dutch": "uitermate",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "extremely, exceedingly",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les12-verbijsterend",
+    "chapters": [
+      12
+    ],
+    "type": "adjective",
+    "dutch": "verbijsterend",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "bewildering, staggering, astonishing",
+    "irregular_forms": null,
+    "notes": "from verbijsteren (to bewilder)",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-spieken",
+    "chapters": [
+      12
+    ],
+    "type": "verb",
+    "dutch": "spieken",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to cheat by looking at someone else's work; to peek",
+    "irregular_forms": null,
+    "notes": "regular: spiekte, gespiekt",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-belangwekkend",
+    "chapters": [
+      12
+    ],
+    "type": "adjective",
+    "dutch": "belangwekkend",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "significant, of interest, noteworthy",
+    "irregular_forms": null,
+    "notes": "seen as: belangwekkende",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-storten",
+    "chapters": [
+      12
+    ],
+    "type": "verb",
+    "dutch": "storten",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to pour, to dump; to deposit (money); to plunge",
+    "irregular_forms": null,
+    "notes": "seen as: gestort. Regular: stortte, heeft gestort (is gestort when it means to fall or plunge). Related: geld storten (to deposit money), zich storten op (to throw oneself into)",
+    "check_meaning": true
+  },
+  {
+    "id": "les12-herbergen",
+    "chapters": [
+      12
+    ],
+    "type": "verb",
+    "dutch": "herbergen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to house, to accommodate, to shelter",
+    "irregular_forms": null,
+    "notes": "seen as: herbergt. The her- is not a prefix here, so the participle has ge-: herbergde, geherbergd",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-uitdrukkelijk",
+    "chapters": [
+      12
+    ],
+    "type": "adjective",
+    "dutch": "uitdrukkelijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "explicit, express, emphatic",
+    "irregular_forms": null,
+    "notes": "seen as: uitdrukkelijke. Also an adverb: expressly",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-bijkomend",
+    "chapters": [
+      12
+    ],
+    "type": "adjective",
+    "dutch": "bijkomend",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "additional, incidental",
+    "irregular_forms": null,
+    "notes": "typical: een bijkomend voordeel (an added advantage)",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-afgezaagd",
+    "chapters": [
+      12
+    ],
+    "type": "adjective",
+    "dutch": "afgezaagd",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "overused, hackneyed, cliched",
+    "irregular_forms": null,
+    "notes": "seen as: afgezaagde. Typical: een afgezaagde keus / grap",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-belichten",
+    "chapters": [
+      12
+    ],
+    "type": "verb",
+    "dutch": "belichten",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to highlight, to shed light on; to expose (a photo)",
+    "irregular_forms": null,
+    "notes": "regular: belichtte, heeft belicht",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-reus",
+    "chapters": [
+      12
+    ],
+    "type": "noun",
+    "dutch": "reus",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "giant",
+    "irregular_forms": "plural: reuzen (s becomes z)",
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les12-uitvoering",
+    "chapters": [
+      12
+    ],
+    "type": "noun",
+    "dutch": "uitvoering",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "execution, implementation; performance; version, model",
+    "irregular_forms": null,
+    "notes": "plural: uitvoeringen. From uitvoeren",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-belevenis",
+    "chapters": [
+      12
+    ],
+    "type": "noun",
+    "dutch": "belevenis",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "experience (something you live through)",
+    "irregular_forms": null,
+    "notes": "plural: belevenissen",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-hoe-het-ook-zij",
+    "chapters": [
+      12
+    ],
+    "type": "phrase",
+    "dutch": "hoe het ook zij",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "be that as it may, in any case",
+    "irregular_forms": null,
+    "notes": "formal. zij is an old subjunctive of zijn",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-enigszins",
+    "chapters": [
+      12
+    ],
+    "type": "adverb",
+    "dutch": "enigszins",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "somewhat, to some extent",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les12-bevooroordeeld",
+    "chapters": [
+      12
+    ],
+    "type": "adjective",
+    "dutch": "bevooroordeeld",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "prejudiced, biased",
+    "irregular_forms": null,
+    "notes": "from het vooroordeel (prejudice). Spelling: be-voor-oordeel-d",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-uiteraard",
+    "chapters": [
+      12
+    ],
+    "type": "adverb",
+    "dutch": "uiteraard",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "of course, naturally",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les12-plan-van-aanpak",
+    "chapters": [
+      12
+    ],
+    "type": "noun",
+    "dutch": "plan van aanpak",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "plan of action, work plan",
+    "irregular_forms": null,
+    "notes": "common project term",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-kostenplaatje",
+    "chapters": [
+      12
+    ],
+    "type": "noun",
+    "dutch": "kostenplaatje",
+    "article": "het",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "overview of costs, cost estimate",
+    "irregular_forms": null,
+    "notes": "plural: kostenplaatjes",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-aandacht-trekken",
+    "chapters": [
+      12
+    ],
+    "type": "phrase",
+    "dutch": "(de) aandacht trekken",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to attract attention",
+    "irregular_forms": "trok, heeft getrokken",
+    "notes": "seen as: trekt de aandacht",
+    "check_meaning": false
+  },
+  {
+    "id": "les12-herstellen",
+    "chapters": [
+      12
+    ],
+    "type": "verb",
+    "dutch": "herstellen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "van (when recovering from something)",
+    "english": "to repair, to restore, to recover",
+    "irregular_forms": null,
+    "notes": "seen as: herstelt. herstelde, hersteld (no ge-). Do not confuse with herbergen",
+    "check_meaning": false
+  }
+]
