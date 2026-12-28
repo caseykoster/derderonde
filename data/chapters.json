@@ -1,6 +1,11 @@
 {
   "chapters": [
     {
+      "id": "les1",
+      "title": "Les 1",
+      "file": "les1.json"
+    },
+    {
       "id": "les4",
       "title": "Les 4",
       "file": "les4.json"

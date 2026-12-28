@@ -1,0 +1,290 @@
+[
+  {
+    "id": "les1-voorstellen",
+    "chapters": [
+      1
+    ],
+    "type": "verb",
+    "dutch": "voorstellen",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to propose, to suggest; to introduce; to represent",
+    "irregular_forms": null,
+    "notes": "seen as: voorstelt. Separable: stelde voor, heeft voorgesteld. Related: zich voorstellen (to introduce oneself; to imagine), het voorstel (proposal)",
+    "check_meaning": true
+  },
+  {
+    "id": "les1-tof",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "tof",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "great, cool, nice",
+    "irregular_forms": null,
+    "notes": "informal",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-sowieso",
+    "chapters": [
+      1
+    ],
+    "type": "adverb",
+    "dutch": "sowieso",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "in any case, anyway, definitely",
+    "irregular_forms": null,
+    "notes": "from German",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-liefst",
+    "chapters": [
+      1
+    ],
+    "type": "adverb",
+    "dutch": "liefst",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "preferably; most of all",
+    "irregular_forms": null,
+    "notes": "superlative of graag: graag, liever, liefst. Typical: het liefst (what one likes best). As an adjective: sweetest, dearest",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-daarover",
+    "chapters": [
+      1
+    ],
+    "type": "adverb",
+    "dutch": "daarover",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "about that, about it",
+    "irregular_forms": null,
+    "notes": "daar + over. Often split: daar weet ik niets over",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-quitte",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "quitte",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "even, quits (nobody owes anything)",
+    "irregular_forms": null,
+    "notes": "typical: we staan quitte (we're even), quitte spelen (to break even)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-aanbieding",
+    "chapters": [
+      1
+    ],
+    "type": "noun",
+    "dutch": "aanbieding",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "special offer, deal; offer",
+    "irregular_forms": null,
+    "notes": "plural: aanbiedingen. From aanbieden. Typical: in de aanbieding (on sale)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-gering",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "gering",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "small, slight, limited",
+    "irregular_forms": null,
+    "notes": "seen as: geringe. Typical: een geringe kans (a slim chance)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-uiteraard",
+    "chapters": [
+      1
+    ],
+    "type": "adverb",
+    "dutch": "uiteraard",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "of course, naturally",
+    "irregular_forms": null,
+    "notes": null,
+    "check_meaning": false
+  },
+  {
+    "id": "les1-verwant",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "verwant (aan)",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": "aan",
+    "english": "related (to), akin (to)",
+    "irregular_forms": null,
+    "notes": "typical: verwante talen (related languages). Noun: de verwant (relative)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-overeenkomst",
+    "chapters": [
+      1
+    ],
+    "type": "noun",
+    "dutch": "overeenkomst",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "similarity; agreement, contract",
+    "irregular_forms": null,
+    "notes": "seen as: overeenkomsten (plural). From overeenkomen",
+    "check_meaning": true
+  },
+  {
+    "id": "les1-halen",
+    "chapters": [
+      1
+    ],
+    "type": "verb",
+    "dutch": "halen",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "to get, to fetch; to reach, to achieve; to pass (an exam)",
+    "irregular_forms": null,
+    "notes": "seen as: haalden. Regular: haalde, heeft gehaald",
+    "check_meaning": true
+  },
+  {
+    "id": "les1-bijgaand",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "bijgaand",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "enclosed, attached, accompanying",
+    "irregular_forms": null,
+    "notes": "formal, used in letters and emails. Also an adverb: bijgaand vindt u ... (please find enclosed ...)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-aanspreekvorm",
+    "chapters": [
+      1
+    ],
+    "type": "noun",
+    "dutch": "aanspreekvorm",
+    "article": "de",
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "form of address",
+    "irregular_forms": null,
+    "notes": "plural: aanspreekvormen. For example u or jij. From aanspreken (to address)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-dergelijk",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "dergelijk",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "such, similar, like that",
+    "irregular_forms": null,
+    "notes": "seen as: dergelijke. Typical: een dergelijk probleem (such a problem), en dergelijke (and the like)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-zomin",
+    "chapters": [
+      1
+    ],
+    "type": "adverb",
+    "dutch": "zomin",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "no more than, just as little as",
+    "irregular_forms": null,
+    "notes": "typical: (net) zomin als (no more than, any more than). Related: evenmin (neither)",
+    "check_meaning": false
+  },
+  {
+    "id": "les1-aanslaan",
+    "chapters": [
+      1
+    ],
+    "type": "verb",
+    "dutch": "aanslaan",
+    "article": null,
+    "reflexive": false,
+    "separable": true,
+    "preposition": null,
+    "english": "to catch on, to be a success; to start (an engine)",
+    "irregular_forms": "sloeg aan, is / heeft aangeslagen",
+    "notes": "seen as: sloeg aan. Typical: het idee sloeg aan (the idea caught on)",
+    "check_meaning": true
+  },
+  {
+    "id": "les1-kernachtig",
+    "chapters": [
+      1
+    ],
+    "type": "adjective",
+    "dutch": "kernachtig",
+    "article": null,
+    "reflexive": false,
+    "separable": false,
+    "preposition": null,
+    "english": "concise, pithy, to the point",
+    "irregular_forms": null,
+    "notes": "from de kern (core)",
+    "check_meaning": false
+  }
+]
